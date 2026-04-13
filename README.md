@@ -41,4 +41,5 @@ As principais colunas processadas no projeto são:
 - `Location` / `Device`: Dados demográficos e técnicos.
 
 ---
-Desenvolvido por [Seu Nome] - Focado em Data Analytics e Business Intelligence.
+Desenvolvido por Fellipe Castro - Focado em Data Analytics e Business Intelligence.
+
